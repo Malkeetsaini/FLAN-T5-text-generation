@@ -1,0 +1,21 @@
+qa_flan_t5/
+│
+├── data/
+│   ├── train.csv
+│   └── test.csv
+│
+├── configs/
+│   └── config.py
+│
+├── datasets/
+│   ├── __init__.py
+│   └── qa_dataset.py
+│
+├── models/
+│   ├── __init__.py
+│   └── flan_t5.py
+│
+├── train.py
+├── inference.py
+├── requirements.txt
+└── saved_model/

@@ -1,0 +1,11 @@
+MODEL_NAME = "google/flan-t5-small"
+
+MAX_INPUT_LENGTH = 128
+MAX_TARGET_LENGTH = 128
+
+BATCH_SIZE = 4
+EPOCHS = 5
+
+LEARNING_RATE = 2e-5
+
+MODEL_SAVE_PATH = "saved_model"
